@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room Studio</title>
+<meta name="claude:search" content="Site de Room Studio, studio de rendus 3D d'intérieur. Grandes images en grille de salons, de chambres et de salles de bain, les matières travaillées, la façon de travailler et un lien pour écrire sur WhatsApp. Mise en page sobre et éditoriale  titres en police géométrique, fond beige chaud, tons brun et taupe. Site de studio d'archviz, portfolio de visualisation d'intérieur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f1ebe2;--bg2:#e7ded1;--ink:#2b211a;--mute:#7b6a58;--line:#dbd0c2;--or:#8a6a4c;--dot:#e2652f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,Outfit,sans-serif;font-weight:500;letter-spacing:-.025em;line-height:1.05;margin:0}
+img{max-width:100%;display:block}
+a{color:inherit}
+.pad{padding-inline:max(4vw,16px)}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:16px;height:60px;border-bottom:1px solid var(--line)}
+nav b{font-family:Syne,sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em}
+nav div{display:flex;gap:28px;align-items:center}
+nav a{text-decoration:none;font-size:15px}
+nav a:hover{color:var(--or)}
+nav .wa{color:var(--or)}
+@media(max-width:640px){nav .l{display:none}}
+</style>
+<nav class="pad"><a href="#top" style="text-decoration:none"><b>Room Studio</b></a><div><a class="l" href="#salons">Salons</a><a class="l" href="#chambres">Chambres</a><a class="l" href="#sdb">Salles de bain</a><a class="wa js-wa" href="#contact">WhatsApp →</a></div></nav>
+
+<style>
+.hero{position:relative;height:min(82vh,860px);min-height:460px;background:#e6dccf;color:#2b211a;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-block:clamp(28px,4vw,56px)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 60% at 50% 45%,rgba(255,250,242,.75),transparent 72%);pointer-events:none}
+.mark{position:relative;font-family:Syne,sans-serif;font-weight:600;line-height:.8;letter-spacing:-.06em;margin:0;font-size:clamp(84px,19vw,300px)}
+@media(max-width:600px){.mark{font-size:25vw}}
+.mark span{display:block}
+.mark .s{color:#a08a73;position:relative;width:max-content;margin-inline:auto}
+.mark .dot{display:inline;position:absolute;left:100%;bottom:0;color:var(--dot)}
+.cote{position:absolute;left:max(4vw,16px);right:max(4vw,16px);bottom:clamp(28px,4vw,56px);display:flex;align-items:center;gap:14px;margin-top:clamp(22px,3vw,40px);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8f7c68}
+.cote i{flex:1;height:1px;background:#8f7c68;position:relative}
+.cote i::before,.cote i::after{content:"";position:absolute;top:-6px;width:1px;height:13px;background:#8f7c68}
+.cote i::before{left:0}.cote i::after{right:0}
+.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,5vw,96px);padding-block:clamp(40px,6vw,88px) clamp(48px,7vw,104px);align-items:end}
+.intro h1{font-size:clamp(38px,5.2vw,74px)}
+.intro p{margin:0 0 16px;color:var(--mute)}
+.link{color:var(--or);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+@media(max-width:820px){.hero{height:64vh}.intro{grid-template-columns:1fr}}
+</style>
+<header id="top" class="home">
+  <div class="hero pad">
+    <h1 class="mark" aria-label="Room Studio"><span>Room</span><span class="s">Studio<span class="dot">.</span></span></h1>
+    <div class="cote" aria-hidden="true"><i></i>Rendus 3D d'intérieur<i></i></div>
+  </div>
+  <div class="intro pad">
+    <h1>Des rendus 3D d'intérieur qu'on prend pour des photos.</h1>
+    <div><p>On part de vos photos ou de vos plans, on refait la pièce en 3D à ses vraies dimensions, et on soigne chaque matière jusqu'au rendu final.</p><a class="link js-wa" href="#contact">Nous écrire sur WhatsApp</a></div>
+  </div>
+</header>
+<style>
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-bottom:clamp(40px,6vw,88px)}
+.cats a{text-decoration:none;display:block}
+.cats .im{overflow:hidden;aspect-ratio:4/5}
+.cats img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cats a:hover img{transform:scale(1.03)}
+.cats h2{font-size:clamp(24px,2.4vw,32px);margin-top:14px;display:flex;justify-content:space-between;align-items:baseline}
+.cats h2 span{font-family:Outfit,sans-serif;font-size:15px;color:var(--or);letter-spacing:0}
+.cats p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.back{display:inline-block;margin-bottom:24px;text-decoration:none;color:var(--or);font-size:15px}
+.view{display:none}.view.on{display:block}
+body.cat .home{display:none}
+@media(max-width:760px){.cats{grid-template-columns:1fr}.cats .im{aspect-ratio:3/2}}
+</style>
+<div class="cats pad home">
+  <a href="#salons"><div class="im"><img src="img/salon_u.jpg" alt="Salon marocain"></div><h2>Salons <span>Voir →</span></h2><p>Salons marocains, séjours, pièces de réception</p></a>
+  <a href="#chambres"><div class="im"><img src="img/chambre_1.jpg" alt="Chambre"></div><h2>Chambres <span>Voir →</span></h2><p>Linge de lit, textiles, mobilier</p></a>
+  <a href="#sdb"><div class="im"><img src="img/sdb_1.jpg" alt="Salle de bain"></div><h2>Salles de bain <span>Voir →</span></h2><p>Carrelages, mosaïques, sanitaires</p></a>
+</div>
+
+<style>
+section{border-top:1px solid var(--line);padding-block:clamp(36px,5vw,72px)}
+.top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,96px);margin-bottom:clamp(24px,3vw,40px)}
+.top h2{font-size:clamp(30px,3.6vw,46px)}
+.top p{margin:0 0 12px;max-width:62ch}
+.mat{color:var(--mute);font-size:15px}
+.mat span{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.grid button{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}
+.grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.grid .big{grid-column:span 2;grid-row:span 2}
+.grid .big img{aspect-ratio:auto;height:100%}
+.grid figure{margin:0}
+.grid figcaption{font-size:13px;color:var(--mute);padding-top:6px}
+.grid.four{grid-template-columns:repeat(3,minmax(0,1fr))}
+.film{margin:10px 0 0}.film video{width:100%;display:block;aspect-ratio:16/9;background:#000}.film figcaption{font-size:13px;color:var(--mute);padding-top:6px}
+.grid.four .big{grid-column:1/-1;grid-row:auto}
+.grid.four .big img{aspect-ratio:21/9}
+@media(max-width:760px){.top{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.grid .big{grid-column:1/-1;grid-row:auto}.grid .big img{aspect-ratio:3/2}}
+</style>
+<section id="salons" class="pad view"><a class="back" href="#top">← Toutes les catégories</a>
+  <div class="top">
+    <h2>Salons</h2>
+    <div>
+      <p>Salons marocains, séjours et pièces de réception : banquettes sur mesure en U ou en L, boiseries sombres filetées de laiton, murs en tadelakt, lumière de lanterne. On décline la même pièce en plusieurs configurations pour comparer avant de décider.</p>
+      <p class="mat">Matières — <span>velours ciselé, bois sombre et laiton, tadelakt, marbre poli, tapis en laine</span></p>
+    </div>
+  </div>
+  <div class="grid" data-g="salon"></div>
+  <figure class="film"><video src="img/salon.mp4" poster="img/salon_u.jpg" controls muted playsinline preload="metadata"></video><figcaption>Visite en vidéo du salon marocain</figcaption></figure>
+</section>
+
+<section id="chambres" class="pad view"><a class="back" href="#top">← Toutes les catégories</a>
+  <div class="top">
+    <h2>Chambres</h2>
+    <div>
+      <p>Linge de lit, coussins, rideaux, tapis : chaque textile garde son tombé, ses plis et sa façon de prendre la lumière. On reproduit la chambre telle qu'elle est, ou on change une couleur, un tissu, un meuble.</p>
+      <p class="mat">Matières — <span>velours, soie, coton matelassé, laine, lin, noyer, chêne, laque, verre</span></p>
+    </div>
+  </div>
+  <div class="grid" data-g="chambre"></div>
+</section>
+
+<section id="sdb" class="pad view"><a class="back" href="#top">← Toutes les catégories</a>
+  <div class="top">
+    <h2>Salles de bain</h2>
+    <div>
+      <p>Carrelages et mosaïques posés à leur vrai format, joints compris. Sanitaires, robinetterie, miroirs et luminaires modélisés au détail près, éclairés comme le soir dans la pièce.</p>
+      <p class="mat">Matières — <span>mosaïque, faïence, marbre, céramique, bois, métal noir mat, verre</span></p>
+    </div>
+  </div>
+  <div class="grid four" data-g="sdb"></div>
+</section>
+
+<style>
+.work .top{margin-bottom:0}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;counter-reset:n;align-self:end}
+.list li{border-top:1px solid var(--line);padding:14px 0 4px;counter-increment:n;font-size:16px}
+.list li::before{content:"0" counter(n);display:block;font-size:13px;color:var(--or);margin-bottom:4px;letter-spacing:.08em}
+@media(max-width:760px){.list{grid-template-columns:1fr 1fr;gap:0 16px}}
+</style>
+<section id="travail" class="pad work home">
+  <div class="top">
+    <h2>Comment on travaille</h2>
+    <ol class="list">
+      <li>Vos photos ou plans</li>
+      <li>Modélisation à l'échelle</li>
+      <li>Matières et lumière</li>
+      <li>Images HD livrées</li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--bg2);color:var(--ink);border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.contact h2{font-size:clamp(34px,4.6vw,64px);max-width:16ch}
+.contact p{margin:14px 0 0;color:var(--mute)}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;padding:16px 26px;font-weight:500}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:14px;padding-block:22px}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="pad contact">
+  <div><h2>Une pièce à mettre en image ?</h2><p>Envoyez-nous une photo ou un plan, on vous répond sur WhatsApp. <span class="js-num"></span></p></div>
+  <a class="btn js-wa" href="#contact">Écrire sur WhatsApp</a>
+</section>
+<footer class="pad"><span>Room Studio</span><span>Rendus 3D d'intérieur</span></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1600px);width:100%}
+dialog::backdrop{background:rgba(12,11,10,.92)}
+dialog img{width:100%;max-height:86vh;object-fit:contain}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;color:#fff;padding-top:10px;gap:12px;font-size:14px}
+dialog button{min-width:44px;height:44px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;padding:0 14px;font:inherit}
+</style>
+<dialog id="lb"><img id="lbImg" alt=""><div class="bar"><button id="lbPrev" aria-label="Précédente">←</button><span id="lbCap"></span><span><button id="lbNext" aria-label="Suivante">→</button> <button id="lbClose">Fermer</button></span></div></dialog>
+
+<script>
+{
+// Numéro WhatsApp au format international, sans + ni espaces (ex. 32470123456)
+const WHATSAPP = "32495825694";
+const MSG = "Bonjour Room Studio, nous aimerions un rendu 3D pour un intérieur.";
+const G = {
+  salon:[["salon_u.jpg","Salon marocain en U"],["salon_l.jpg","Variante en L"],["salon_tissu.jpg","Traversin en velours ciselé champagne"]],
+  chambre:[["chambre_1.jpg","Velours bleu nuit, couvre-lit matelassé, soie"],["chambre_3.jpg","Banquettes en velours, tapis en laine"],["chambre_4.jpg","Soie, coussins à pois, coton matelassé"]],
+  sdb:[["sdb_1.jpg","Mosaïque hexagonale, faïence et marbre"],["sdb_2.jpg","Baignoire îlot, appliques lanterne"],["sdb_3.jpg","Meuble-vasque, miroir cadre noir"],["sdb_4.jpg","WC suspendu, caisson en marbre"]]
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+for (const k in G){
+  document.querySelector(`[data-g="${k}"]`).innerHTML=G[k].map(([f,c],i)=>`<figure class="${i===0?'big':''}"><button data-k="${k}" data-i="${i}" aria-label="Agrandir : ${esc(c)}"><img src="img/${f}" alt="${esc(c)}"></button>${i===0?'':`<figcaption>${esc(c)}</figcaption>`}</figure>`).join('');
+}
+const lb=document.getElementById('lb'),li=document.getElementById('lbImg'),lc=document.getElementById('lbCap');
+let cur={k:'chambre',i:0};
+const show=()=>{const [f,c]=G[cur.k][cur.i];li.src='img/'+f;li.alt=c;lc.textContent=c};
+document.addEventListener('click',e=>{const b=e.target.closest('.grid button');if(!b)return;cur={k:b.dataset.k,i:+b.dataset.i};show();lb.showModal()});
+document.getElementById('lbPrev').onclick=()=>{cur.i=(cur.i+G[cur.k].length-1)%G[cur.k].length;show()};
+document.getElementById('lbNext').onclick=()=>{cur.i=(cur.i+1)%G[cur.k].length;show()};
+document.getElementById('lbClose').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')document.getElementById('lbNext').click();if(e.key==='ArrowLeft')document.getElementById('lbPrev').click()});
+const route=()=>{const h=location.hash.slice(1);const v=['salons','chambres','sdb'].includes(h)?h:'';document.body.classList.toggle('cat',!!v);document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id===v));if(v)scrollTo(0,0);else if(h==='top')scrollTo(0,0)};
+addEventListener('hashchange',route);route();
+const waLink=WHATSAPP?`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(MSG)}`:'';
+document.querySelectorAll('.js-wa').forEach(a=>{
+  if(waLink){a.href=waLink;a.target='_blank';a.rel='noopener'}
+  else{a.title='Numéro WhatsApp à ajouter';a.addEventListener('click',e=>e.preventDefault())}
+});
+document.querySelector('.js-num').textContent=WHATSAPP?'+32 495 82 56 94':'';
+}
+</script>
+</body>
+</html>
