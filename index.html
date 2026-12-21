@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Room Studio</title>
-<meta name="claude:search" content="Site de Room Studio, studio de rendus 3D d'intérieur. Grandes images en grille de salons, de chambres et de salles de bain, les matières travaillées, la façon de travailler et un lien pour écrire sur WhatsApp. Mise en page sobre et éditoriale  titres en police géométrique, fond beige chaud, tons brun et taupe. Site de studio d'archviz, portfolio de visualisation d'intérieur.">
+<title>Choufti</title>
+<meta name="claude:search" content="Site de Choufti, studio de rendus 3D d'intérieur. Grandes images en grille de salons, de chambres et de salles de bain, les matières travaillées, la façon de travailler et un lien pour écrire sur WhatsApp. Mise en page sobre et éditoriale  titres en police géométrique, fond beige chaud, tons brun et taupe. Site de studio d'archviz, portfolio de visualisation d'intérieur.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600&family=Outfit:wght@400;500;700&family=Manrope:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f1ebe2;--bg2:#e7ded1;--ink:#2b211a;--mute:#7b6a58;--line:#dbd0c2;--or:#8a6a4c;--dot:#e2652f}
+:root{color-scheme:light;--bg:#D8C3A5;--bg2:#ceb795;--ink:#1a2b45;--mute:#5a5040;--line:#c2ab88;--or:#8A1538;--dot:#8A1538;--blue:#1D4E89}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
@@ -25,36 +25,46 @@ a{color:inherit}
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:16px;height:60px;border-bottom:1px solid var(--line)}
-nav b{font-family:Syne,sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em}
+nav b{color:var(--blue);font-family:Outfit,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.04em}
+nav b i{font-style:normal;color:var(--dot)}
 nav div{display:flex;gap:28px;align-items:center}
 nav a{text-decoration:none;font-size:15px}
 nav a:hover{color:var(--or)}
 nav .wa{color:var(--or)}
 @media(max-width:640px){nav .l{display:none}}
 </style>
-<nav class="pad"><a href="#top" style="text-decoration:none"><b>Room Studio</b></a><div><a class="l" href="#salons">Salons</a><a class="l" href="#chambres">Chambres</a><a class="l" href="#sdb">Salles de bain</a><a class="wa js-wa" href="#contact">WhatsApp →</a></div></nav>
+<nav class="pad"><a href="#top" style="text-decoration:none"><b class="logo">ch<span class="e">o</span>uf<span class="or"><span class="tt">t</span>i</span><span class="ex">i</span></b></a><div><a class="l" href="#salons">Salons</a><a class="l" href="#chambres">Chambres</a><a class="l" href="#sdb">Salles de bain</a><a class="l" href="#cuisines">Cuisines</a><a class="wa js-wa" href="#contact">WhatsApp →</a></div></nav>
 
 <style>
-.hero{position:relative;height:min(82vh,860px);min-height:460px;background:#e6dccf;color:#2b211a;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-block:clamp(28px,4vw,56px)}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 60% at 50% 45%,rgba(255,250,242,.75),transparent 72%);pointer-events:none}
+.hero{position:relative;height:calc(100vh - 60px);height:calc(100svh - 60px);min-height:460px;background:#D8C3A5;color:var(--blue);overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-block:clamp(28px,4vw,56px)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 60% at 50% 45%,rgba(245,236,222,.7),transparent 72%);pointer-events:none}
 .mark{position:relative;font-family:Syne,sans-serif;font-weight:600;line-height:.8;letter-spacing:-.06em;margin:0;font-size:clamp(84px,19vw,300px)}
-@media(max-width:600px){.mark{font-size:25vw}}
+@media(max-width:600px){.mark{font-size:25vw}.mark.one{font-size:19vw}}
 .mark span{display:block}
 .mark .s{color:#a08a73;position:relative;width:max-content;margin-inline:auto}
+.mark.one{font-family:Outfit,sans-serif;font-weight:700;font-size:clamp(80px,19vw,310px);letter-spacing:-.025em}
+.mark.one span{width:max-content;margin-inline:auto;position:relative}
+.mark em{font-style:normal;color:inherit}
+.tt,.mark.one span.tt{display:inline;font-family:Manrope,Outfit,sans-serif;font-weight:700;font-style:normal}
+.ex,.mark.one span.ex{display:inline-block;transform:rotate(180deg) translateY(var(--exy,0));margin:0 0 0 .1em;width:auto}
+.or,.mark.one span.or{display:inline;color:var(--dot)}
+.e{position:relative;display:inline-block;font-style:normal;line-height:1}
+.e::after{content:"";position:absolute;width:.085em;height:.085em;border-radius:50%;background:var(--dot);left:52%;top:62.4%;transform:translate(-50%,-50%);box-shadow:0 0 0 .018em #D8C3A5}
+.mark .q{color:var(--dot);font-weight:700}
 .mark .dot{display:inline;position:absolute;left:100%;bottom:0;color:var(--dot)}
-.cote{position:absolute;left:max(4vw,16px);right:max(4vw,16px);bottom:clamp(28px,4vw,56px);display:flex;align-items:center;gap:14px;margin-top:clamp(22px,3vw,40px);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8f7c68}
-.cote i{flex:1;height:1px;background:#8f7c68;position:relative}
-.cote i::before,.cote i::after{content:"";position:absolute;top:-6px;width:1px;height:13px;background:#8f7c68}
+.cote{position:absolute;left:max(4vw,16px);right:max(4vw,16px);bottom:clamp(28px,4vw,56px);display:flex;align-items:center;gap:14px;margin-top:clamp(22px,3vw,40px);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6b5d48}
+.cote i{flex:1;height:1px;background:#6b5d48;position:relative}
+.cote i::before,.cote i::after{content:"";position:absolute;top:-6px;width:1px;height:13px;background:#6b5d48}
 .cote i::before{left:0}.cote i::after{right:0}
 .intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,5vw,96px);padding-block:clamp(40px,6vw,88px) clamp(48px,7vw,104px);align-items:end}
 .intro h1{font-size:clamp(38px,5.2vw,74px)}
 .intro p{margin:0 0 16px;color:var(--mute)}
 .link{color:var(--or);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
-@media(max-width:820px){.hero{height:64vh}.intro{grid-template-columns:1fr}}
+@media(max-width:820px){.intro{grid-template-columns:1fr}}
 </style>
 <header id="top" class="home">
   <div class="hero pad">
-    <h1 class="mark" aria-label="Room Studio"><span>Room</span><span class="s">Studio<span class="dot">.</span></span></h1>
+    <h1 class="mark one" aria-label="Choufti !"><span>ch<i class="e">o</i>uf<span class="or"><span class="tt">t</span>i</span><span class="ex">i</span></span></h1>
     <div class="cote" aria-hidden="true"><i></i>Rendus 3D d'intérieur<i></i></div>
   </div>
   <div class="intro pad">
@@ -63,23 +73,26 @@ nav .wa{color:var(--or)}
   </div>
 </header>
 <style>
-.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-bottom:clamp(40px,6vw,88px)}
-.cats a{text-decoration:none;display:block}
-.cats .im{overflow:hidden;aspect-ratio:4/5}
-.cats img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.cats a:hover img{transform:scale(1.03)}
-.cats h2{font-size:clamp(24px,2.4vw,32px);margin-top:14px;display:flex;justify-content:space-between;align-items:baseline}
-.cats h2 span{font-family:Outfit,sans-serif;font-size:15px;color:var(--or);letter-spacing:0}
-.cats p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.cats{padding-bottom:clamp(48px,7vw,104px);counter-reset:c}
+.cats a{display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;align-items:baseline;gap:16px;text-decoration:none;border-top:1px solid var(--line);padding:clamp(14px,2vw,26px) 0;counter-increment:c}
+.cats a:last-child{border-bottom:1px solid var(--line)}
+.cats a::before{content:"0" counter(c);font-size:14px;color:var(--mute);letter-spacing:.08em}
+.cats h2{font-size:clamp(44px,8vw,120px);font-weight:500;letter-spacing:-.045em;line-height:.95;transition:color .25s,transform .35s}
+.cats small{font-size:14px;color:var(--mute);text-align:right;max-width:24ch;line-height:1.4}
+.cats small b{display:block;font-weight:400;color:var(--or);font-size:22px;margin-top:6px;transition:transform .3s}
+.cats a:hover h2{color:var(--dot);transform:translateX(.08em)}
+.cats a:hover small b{transform:translateX(6px)}
+.cats em{font-style:normal;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--dot);vertical-align:super;margin-left:.6em;font-family:Outfit,sans-serif}
 .back{display:inline-block;margin-bottom:24px;text-decoration:none;color:var(--or);font-size:15px}
 .view{display:none}.view.on{display:block}
 body.cat .home{display:none}
-@media(max-width:760px){.cats{grid-template-columns:1fr}.cats .im{aspect-ratio:3/2}}
+@media(max-width:760px){.cats a{grid-template-columns:2.4em minmax(0,1fr)}.cats small{grid-column:2;text-align:left}.cats small b{display:none}}
 </style>
-<div class="cats pad home">
-  <a href="#salons"><div class="im"><img src="img/salon_u.jpg" alt="Salon marocain"></div><h2>Salons <span>Voir →</span></h2><p>Salons marocains, séjours, pièces de réception</p></a>
-  <a href="#chambres"><div class="im"><img src="img/chambre_1.jpg" alt="Chambre"></div><h2>Chambres <span>Voir →</span></h2><p>Linge de lit, textiles, mobilier</p></a>
-  <a href="#sdb"><div class="im"><img src="img/sdb_1.jpg" alt="Salle de bain"></div><h2>Salles de bain <span>Voir →</span></h2><p>Carrelages, mosaïques, sanitaires</p></a>
+<div class="cats pad home" role="navigation" aria-label="Catégories">
+  <a href="#salons"><h2>Salons</h2><small>Marocains, séjours, réception<b>→</b></small></a>
+  <a href="#chambres"><h2>Chambres</h2><small>Linge de lit, textiles, mobilier<b>→</b></small></a>
+  <a href="#sdb"><h2>Salles de bain</h2><small>Carrelages, mosaïques, sanitaires<b>→</b></small></a>
+  <a href="#cuisines"><h2>Cuisines<em>Bientôt</em></h2><small>Façades, plans de travail, crédences<b>→</b></small></a>
 </div>
 
 <style>
@@ -136,6 +149,16 @@ section{border-top:1px solid var(--line);padding-block:clamp(36px,5vw,72px)}
   <div class="grid four" data-g="sdb"></div>
 </section>
 
+<section id="cuisines" class="pad view"><a class="back" href="#top">← Toutes les catégories</a>
+  <div class="top">
+    <h2>Cuisines</h2>
+    <div>
+      <p>Façades, plans de travail, crédences, électroménager et éclairage sous meubles, modélisés à partir de vos plans et de vos références.</p>
+      <p class="mat">Premiers projets bientôt en ligne. <a class="link js-wa" href="#contact">Un projet de cuisine ? Écrivez-nous</a></p>
+    </div>
+  </div>
+</section>
+
 <style>
 .work .top{margin-bottom:0}
 .list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;counter-reset:n;align-self:end}
@@ -159,15 +182,17 @@ section{border-top:1px solid var(--line);padding-block:clamp(36px,5vw,72px)}
 .contact{background:var(--bg2);color:var(--ink);border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
 .contact h2{font-size:clamp(34px,4.6vw,64px);max-width:16ch}
 .contact p{margin:14px 0 0;color:var(--mute)}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .btn{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;padding:16px 26px;font-weight:500}
 footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:14px;padding-block:22px}
 @media(max-width:760px){.contact{grid-template-columns:1fr}}
 </style>
 <section id="contact" class="pad contact">
-  <div><h2>Une pièce à mettre en image ?</h2><p>Envoyez-nous une photo ou un plan, on vous répond sur WhatsApp. <span class="js-num"></span></p></div>
-  <a class="btn js-wa" href="#contact">Écrire sur WhatsApp</a>
+  <div><h2>Une pièce à mettre en image ?</h2><p>Envoyez-nous une photo ou un plan, par WhatsApp ou par mail.</p></div>
+  <div class="cta"><a class="btn js-wa" href="#contact">Écrire sur WhatsApp</a><a class="btn ghost js-mail" href="#contact">Envoyer un mail</a></div>
 </section>
-<footer class="pad"><span>Room Studio</span><span>Rendus 3D d'intérieur</span></footer>
+<footer class="pad"><span>Choufti</span><span>Rendus 3D d'intérieur</span></footer>
 
 <style>
 dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1600px);width:100%}
@@ -176,13 +201,37 @@ dialog img{width:100%;max-height:86vh;object-fit:contain}
 dialog .bar{display:flex;justify-content:space-between;align-items:center;color:#fff;padding-top:10px;gap:12px;font-size:14px}
 dialog button{min-width:44px;height:44px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;padding:0 14px;font:inherit}
 </style>
+<style>
+.badge{position:fixed;left:22px;bottom:22px;z-index:20;width:88px;height:88px;border-radius:50%;border:0;background:#f4ecdf;color:var(--blue);font:700 46px/1 Outfit,sans-serif;letter-spacing:0;cursor:pointer;box-shadow:0 6px 20px rgba(43,33,26,.25);display:flex;align-items:center;justify-content:center;transition:transform .25s}
+.badge:hover{transform:scale(1.08)}
+.badge .ex{margin-left:.08em;color:var(--blue)}
+.badge .e::after{width:.13em;height:.13em;background:var(--dot);transform:translate(calc(-50% - .012em),calc(-50% + .004em))}
+#about{max-width:min(92vw,560px);background:var(--bg);color:var(--ink);padding:0;border:0}
+#about::backdrop{background:rgba(43,33,26,.45)}
+#about .in{padding:clamp(28px,5vw,48px)}
+#about .lg{color:var(--blue);font:700 56px/1 Outfit,sans-serif;letter-spacing:-.025em;margin-bottom:22px}
+#about .lg .or{color:var(--dot)}
+#about p{margin:0 0 14px;color:var(--mute)}
+#about p b{color:var(--ink);font-weight:500}
+#about .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+#about .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--ink)}
+</style>
+<button class="badge" id="badge" aria-label="Présentation de Choufti"><span class="e">o</span><span class="ex">i</span></button>
+<dialog id="about" aria-label="Présentation">
+  <button class="x" id="aboutX" aria-label="Fermer">×</button>
+  <div class="in">
+    <div class="lg">ch<span class="e">o</span>uf<span class="or"><span class="tt">t</span>i</span><span class="ex">i</span></div>
+    <div class="row"><a class="btn js-wa" href="#contact">Écrire sur WhatsApp</a><a class="btn ghost js-mail" href="#contact">Envoyer un mail</a></div>
+  </div>
+</dialog>
 <dialog id="lb"><img id="lbImg" alt=""><div class="bar"><button id="lbPrev" aria-label="Précédente">←</button><span id="lbCap"></span><span><button id="lbNext" aria-label="Suivante">→</button> <button id="lbClose">Fermer</button></span></div></dialog>
 
 <script>
 {
 // Numéro WhatsApp au format international, sans + ni espaces (ex. 32470123456)
-const WHATSAPP = "32495825694";
-const MSG = "Bonjour Room Studio, nous aimerions un rendu 3D pour un intérieur.";
+const WHATSAPP = "212695300989";
+const EMAIL = "";  // adresse mail à mettre ici
+const MSG = "Bonjour Choufti, nous aimerions un rendu 3D pour un intérieur.";
 const G = {
   salon:[["salon_u.jpg","Salon marocain en U"],["salon_l.jpg","Variante en L"],["salon_tissu.jpg","Traversin en velours ciselé champagne"]],
   chambre:[["chambre_1.jpg","Velours bleu nuit, couvre-lit matelassé, soie"],["chambre_3.jpg","Banquettes en velours, tapis en laine"],["chambre_4.jpg","Soie, coussins à pois, coton matelassé"]],
@@ -195,20 +244,25 @@ for (const k in G){
 const lb=document.getElementById('lb'),li=document.getElementById('lbImg'),lc=document.getElementById('lbCap');
 let cur={k:'chambre',i:0};
 const show=()=>{const [f,c]=G[cur.k][cur.i];li.src='img/'+f;li.alt=c;lc.textContent=c};
+const ab=document.getElementById('about');document.getElementById('badge').onclick=()=>ab.showModal();document.getElementById('aboutX').onclick=()=>ab.close();ab.addEventListener('click',e=>{if(e.target===ab)ab.close()});
 document.addEventListener('click',e=>{const b=e.target.closest('.grid button');if(!b)return;cur={k:b.dataset.k,i:+b.dataset.i};show();lb.showModal()});
 document.getElementById('lbPrev').onclick=()=>{cur.i=(cur.i+G[cur.k].length-1)%G[cur.k].length;show()};
 document.getElementById('lbNext').onclick=()=>{cur.i=(cur.i+1)%G[cur.k].length;show()};
 document.getElementById('lbClose').onclick=()=>lb.close();
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')document.getElementById('lbNext').click();if(e.key==='ArrowLeft')document.getElementById('lbPrev').click()});
-const route=()=>{const h=location.hash.slice(1);const v=['salons','chambres','sdb'].includes(h)?h:'';document.body.classList.toggle('cat',!!v);document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id===v));if(v)scrollTo(0,0);else if(h==='top')scrollTo(0,0)};
+const route=()=>{const h=location.hash.slice(1);const v=['salons','chambres','sdb','cuisines'].includes(h)?h:'';document.body.classList.toggle('cat',!!v);document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id===v));if(v)scrollTo(0,0);else if(h==='top')scrollTo(0,0)};
 addEventListener('hashchange',route);route();
 const waLink=WHATSAPP?`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(MSG)}`:'';
+document.querySelectorAll('.js-mail').forEach(a=>{
+  if(EMAIL){a.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Demande de rendu 3D')}&body=${encodeURIComponent(MSG)}`}
+  else{a.title='Adresse mail à ajouter';a.addEventListener('click',e=>e.preventDefault())}
+});
 document.querySelectorAll('.js-wa').forEach(a=>{
   if(waLink){a.href=waLink;a.target='_blank';a.rel='noopener'}
   else{a.title='Numéro WhatsApp à ajouter';a.addEventListener('click',e=>e.preventDefault())}
 });
-document.querySelector('.js-num').textContent=WHATSAPP?'+32 495 82 56 94':'';
+
 }
 </script>
 </body>
