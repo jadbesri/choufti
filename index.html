@@ -110,16 +110,53 @@ section{border-top:1px solid var(--line);padding-block:clamp(36px,5vw,72px)}
 .grid figure{margin:0}
 .grid figcaption{font-size:13px;color:var(--mute);padding-top:6px}
 .grid.four{grid-template-columns:repeat(3,minmax(0,1fr))}
-.film{margin:10px 0 0}.film video{width:100%;display:block;aspect-ratio:16/9;background:#000}.film figcaption{font-size:13px;color:var(--mute);padding-top:6px}
+.film{margin:10px 0 0}.film video{width:100%;display:block;aspect-ratio:16/9}.film figcaption{font-size:13px;color:var(--mute);padding-top:6px}
 .grid.four .big{grid-column:1/-1;grid-row:auto}
 .grid.four .big img{aspect-ratio:21/9}
-@media(max-width:760px){.top{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.grid .big{grid-column:1/-1;grid-row:auto}.grid .big img{aspect-ratio:3/2}}
+.grid{gap:clamp(14px,1.8vw,26px)!important}
+.grid button,.subs img,.film video{background:#f4ecdf;border:1px solid #b39b76;padding:clamp(7px,.9vw,13px);box-shadow:0 10px 24px -14px rgba(43,33,26,.45);transition:box-shadow .3s,border-color .3s}
+.grid button:hover,.subs a:hover img{border-color:var(--dot);box-shadow:0 16px 30px -14px rgba(43,33,26,.6)}
+.grid .big{display:flex}.grid .big button{height:100%}
+.grid figcaption,.film figcaption{padding-top:10px}.film{margin-top:clamp(14px,1.8vw,26px)}
+.subs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(14px,1.8vw,26px)}
+.subs a{text-decoration:none;display:flex;flex-direction:column-reverse}
+.subs img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.subs h3{font-size:clamp(24px,2.8vw,38px);padding-bottom:14px;transition:color .25s}
+.subs b{font-weight:400;color:var(--or)}
+.subs a:hover h3{color:var(--dot)}
+.grid.duo{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
+.grid.duo img{height:auto;aspect-ratio:2000/1272}
+@media(max-width:760px){.subs{grid-template-columns:1fr}.grid.duo{grid-template-columns:1fr!important}.top{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.grid .big{grid-column:1/-1;grid-row:auto}.grid .big img{aspect-ratio:3/2}}
 </style>
 <section id="salons" class="pad view"><a class="back" href="#top">← Toutes les catégories</a>
   <div class="top">
     <h2>Salons</h2>
     <div>
-      <p>Salons marocains, séjours et pièces de réception : banquettes sur mesure en U ou en L, boiseries sombres filetées de laiton, murs en tadelakt, lumière de lanterne. On décline la même pièce en plusieurs configurations pour comparer avant de décider.</p>
+      <p>Salons marocains, séjours et pièces de réception. On décline la même pièce en plusieurs configurations pour comparer avant de décider.</p>
+    </div>
+  </div>
+  <div class="subs">
+    <a href="#salons-sejours"><img src="img/salon_cheminee_4.jpg" alt=""><h3>Séjours <b aria-hidden="true">→</b></h3></a>
+    <a href="#salons-marocains"><img src="img/salon_u.jpg" alt=""><h3>Salons marocains <b aria-hidden="true">→</b></h3></a>
+  </div>
+</section>
+
+<section id="salons-sejours" class="pad view"><a class="back" href="#salons">← Salons</a>
+  <div class="top">
+    <h2>Séjour avec cheminée</h2>
+    <div>
+      <p>Un séjour sous charpente apparente, organisé autour d'une cheminée habillée de parement gris. Quatre points de vue, de la cheminée jusqu'à la terrasse.</p>
+      <p class="mat">Matières — <span>parement effet pierre, bois clair, ardoise, laque blanche, tissu chiné, grès gris</span></p>
+    </div>
+  </div>
+  <div class="grid duo" data-g="sejour"></div>
+</section>
+
+<section id="salons-marocains" class="pad view"><a class="back" href="#salons">← Salons</a>
+  <div class="top">
+    <h2>Salons marocains</h2>
+    <div>
+      <p>Banquettes sur mesure en U ou en L, boiseries sombres filetées de laiton, murs en tadelakt, lumière de lanterne.</p>
       <p class="mat">Matières — <span>velours ciselé, bois sombre et laiton, tadelakt, marbre poli, tapis en laine</span></p>
     </div>
   </div>
@@ -234,12 +271,13 @@ const EMAIL = "contact@choufti.ma";
 const MSG = "Bonjour Choufti, nous aimerions un rendu 3D pour un intérieur.";
 const G = {
   salon:[["salon_u.jpg","Salon marocain en U"],["salon_l.jpg","Variante en L"],["salon_tissu.jpg","Traversin en velours ciselé champagne"]],
+  sejour:[["salon_cheminee_4.jpg","Depuis la cheminée, vers la terrasse"],["salon_cheminee_1.jpg","Vue d'ensemble, cheminée et charpente"],["salon_cheminee_2.jpg","Parement gris, banquette en ardoise"],["salon_cheminee_3.jpg","Côté télévision, porte en arche"]],
   chambre:[["chambre_1.jpg","Velours bleu nuit, couvre-lit matelassé, soie"],["chambre_3.jpg","Banquettes en velours, tapis en laine"],["chambre_4.jpg","Soie, coussins à pois, coton matelassé"]],
   sdb:[["sdb_1.jpg","Mosaïque hexagonale, faïence et marbre"],["sdb_2.jpg","Baignoire îlot, appliques lanterne"],["sdb_3.jpg","Meuble-vasque, miroir cadre noir"],["sdb_4.jpg","WC suspendu, caisson en marbre"]]
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 for (const k in G){
-  document.querySelector(`[data-g="${k}"]`).innerHTML=G[k].map(([f,c],i)=>`<figure class="${i===0?'big':''}"><button data-k="${k}" data-i="${i}" aria-label="Agrandir : ${esc(c)}"><img src="img/${f}" alt="${esc(c)}"></button>${i===0?'':`<figcaption>${esc(c)}</figcaption>`}</figure>`).join('');
+  document.querySelector(`[data-g="${k}"]`).innerHTML=G[k].map(([f,c],i)=>`<figure class="${i===0&&k!=='sejour'?'big':''}"><button data-k="${k}" data-i="${i}" aria-label="Agrandir : ${esc(c)}"><img src="img/${f}" alt="${esc(c)}"></button>${i===0&&k!=='sejour'?'':`<figcaption>${esc(c)}</figcaption>`}</figure>`).join('');
 }
 const lb=document.getElementById('lb'),li=document.getElementById('lbImg'),lc=document.getElementById('lbCap');
 let cur={k:'chambre',i:0};
@@ -251,7 +289,7 @@ document.getElementById('lbNext').onclick=()=>{cur.i=(cur.i+1)%G[cur.k].length;s
 document.getElementById('lbClose').onclick=()=>lb.close();
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')document.getElementById('lbNext').click();if(e.key==='ArrowLeft')document.getElementById('lbPrev').click()});
-const route=()=>{const h=location.hash.slice(1);const v=['salons','chambres','sdb','cuisines'].includes(h)?h:'';document.body.classList.toggle('cat',!!v);document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id===v));if(v)scrollTo(0,0);else if(h==='top')scrollTo(0,0)};
+const route=()=>{const h=location.hash.slice(1);const v=document.getElementById(h)?.classList.contains('view')?h:'';document.body.classList.toggle('cat',!!v);document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id===v));document.querySelectorAll('video').forEach(x=>x.pause());if(v)scrollTo(0,0);else if(h==='top')scrollTo(0,0)};
 addEventListener('hashchange',route);route();
 const waLink=WHATSAPP?`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(MSG)}`:'';
 document.querySelectorAll('.js-mail').forEach(a=>{
