@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Site de Choufti, studio de rendus 3D d'intérieur. Grandes images en grille de salons, de chambres et de salles de bain, les matières travaillées, la façon de travailler et un lien pour écrire sur WhatsApp. Mise en page sobre et éditoriale  titres en police géométrique, fond beige chaud, tons brun et taupe. Site de studio d'archviz, portfolio de visualisation d'intérieur.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600&family=Outfit:wght@400;500;700&family=Manrope:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600&family=Outfit:wght@400;500;700&family=Manrope:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#D8C3A5;--bg2:#ceb795;--ink:#1a2b45;--mute:#5a5040;--line:#c2ab88;--or:#8A1538;--dot:#8A1538;--blue:#1D4E89}
 *{box-sizing:border-box;min-width:0}
@@ -266,18 +266,18 @@ dialog button{min-width:44px;height:44px;border:1px solid rgba(255,255,255,.4);b
 #about .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--ink)}
 </style>
 <button class="badge" id="badge" aria-label="Qui sommes-nous ?"><img src="img/logo_c.png" alt="" width="88" height="88"></button>
-<dialog id="about" aria-label="Présentation">
-  <button class="x" id="aboutX" aria-label="Fermer">×</button>
-  <div class="in">
-    <div class="lg">ch<span class="e">o</span>uf<span class="or"><span class="tt">t</span>i</span><span class="ex">i</span></div>
-    <h2>Deux futurs architectes, au service de votre vision</h2>
-    <p>Derrière Choufti, nous sommes deux associés en dernière année d'architecture. Nos études nous ont appris à lire un plan, à composer un espace et à voir une pièce avant qu'elle n'existe.</p>
-    <p>C'est ce regard que nous mettons dans chaque rendu : des proportions justes, des matières fidèles, une lumière travaillée. Nous reprenons une image jusqu'à ce que le moindre pli de tissu tombe comme il faut.</p>
-    <p>Un beau rendu ne devrait pas être réservé aux gros budgets : <b>nos prix restent très abordables</b>. Et vous échangez directement avec nous, du premier message à la livraison.</p>
-    <p>En darija, « choufti » parle de votre vision. À nous de lui donner une image.</p>
-    <div class="row"><a class="btn js-wa" href="#contact">Écrire sur WhatsApp</a><a class="btn ghost js-mail" href="#contact">Envoyer un mail</a></div>
-  </div>
-</dialog>
+<style>#about::backdrop{background:rgba(26,43,69,.18)}#about[open]{position:fixed;margin:0;left:22px;right:auto;top:auto;bottom:128px}#about .x{z-index:2}#about .wa1,#about .ml1{display:inline-block}
+#about{width:min(420px,calc(100vw - 32px));max-width:none;overflow:visible;background:transparent;font-family:Nunito,sans-serif}
+#about .bul{background:#fffaf1;border-radius:26px;padding:20px 24px;color:var(--ink);font-size:17px;line-height:1.5;margin-top:10px;width:fit-content;box-shadow:0 8px 24px -12px rgba(43,33,26,.4)}
+#about .bul.t{font-weight:800;font-size:21px;color:var(--blue);padding:14px 24px}
+#about .bul:last-of-type{border-bottom-left-radius:6px}
+#about .bul b{font-weight:800;color:var(--dot)}
+#about .act{display:flex;align-items:center;gap:16px;margin-top:12px}
+#about .wa1{background:var(--blue);color:#fff;text-decoration:none;border-radius:99px;padding:13px 22px;font-weight:700;font-size:16px}
+#about .ml1{color:var(--ink);font-size:16px;font-weight:600}
+#about .x{top:6px;right:0;background:#fffaf1;border-radius:50%;box-shadow:0 4px 12px -6px rgba(43,33,26,.5);font-family:Nunito}
+@media(max-width:640px){#about[open]{left:16px;bottom:120px}#about .bul{font-size:16px;padding:15px 19px}}
+</style><dialog id="about" aria-label="Présentation"><button class="x" id="aboutX" aria-label="Fermer">×</button><div class="bul t">Salam, nous c'est Choufti&nbsp;!</div><div class="bul">Nous sommes deux, associés et en dernière année d'architecture. On a appris à lire un plan et à voir une pièce avant qu'elle n'existe.</div><div class="bul">Vous nous envoyez une photo ou un plan, et on s'occupe du reste. On reprend chaque image jusqu'à ce que le moindre pli de tissu tombe comme il faut.</div><div class="bul">Côté prix, on reste <b>très abordables</b>. Et vous parlez directement avec nous, du premier message à la livraison.</div><div class="act"><a class="wa1 js-wa" href="#contact">Écrivez-nous sur WhatsApp</a><a class="ml1" href="mailto:contact@choufti.ma">ou par mail</a></div></dialog>
 <dialog id="lb"><img id="lbImg" alt=""><div class="bar"><button id="lbPrev" aria-label="Précédente">←</button><span id="lbCap"></span><span><button id="lbNext" aria-label="Suivante">→</button> <button id="lbClose">Fermer</button></span></div></dialog>
 
 <script>
