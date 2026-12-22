@@ -223,14 +223,25 @@ section{border-top:1px solid var(--line);padding-block:clamp(36px,5vw,72px)}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .btn{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;padding:16px 26px;font-weight:500}
-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:14px;padding-block:22px}
+footer{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:22px 28px;font-size:17px;padding-block:32px 40px}
+footer b{display:block;font-weight:400;font-size:14px;color:var(--mute);margin-bottom:2px}
+footer a{text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--or);border-color:currentColor}
+@media(min-width:901px){footer{padding-left:max(4vw,140px)}}
+@media(max-width:900px){footer{grid-template-columns:1fr 1fr;justify-content:stretch;padding-bottom:120px}}
+@media(max-width:420px){footer{grid-template-columns:1fr}}
 @media(max-width:760px){.contact{grid-template-columns:1fr}}
 </style>
 <section id="contact" class="pad contact">
   <div><h2>Une pièce à mettre en image ?</h2><p>Envoyez-nous une photo ou un plan, par WhatsApp ou par mail.</p></div>
   <div class="cta"><a class="btn js-wa" href="#contact">Écrire sur WhatsApp</a><a class="btn ghost js-mail" href="#contact">Envoyer un mail</a></div>
 </section>
-<footer class="pad"><span>Choufti</span><span>Rendus 3D d'intérieur</span></footer>
+<footer class="pad">
+  <div><b>Téléphone et WhatsApp</b><a href="tel:+212695300989">+212 695 30 09 89</a></div>
+  <div><b>Mail</b><a href="mailto:contact@choufti.ma">contact@choufti.ma</a></div>
+  <div><b>Studio</b><span>Casablanca, Maroc</span></div>
+  <div><b>Choufti</b><span>Rendus 3D d'intérieur</span></div>
+</footer>
 
 <style>
 dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1600px);width:100%}
