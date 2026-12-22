@@ -251,25 +251,30 @@ dialog .bar{display:flex;justify-content:space-between;align-items:center;color:
 dialog button{min-width:44px;height:44px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;padding:0 14px;font:inherit}
 </style>
 <style>
-.badge{position:fixed;left:22px;bottom:22px;z-index:20;width:88px;height:88px;border-radius:50%;border:0;background:#f4ecdf;color:var(--blue);font:700 46px/1 Outfit,sans-serif;letter-spacing:0;cursor:pointer;box-shadow:0 6px 20px rgba(43,33,26,.25);display:flex;align-items:center;justify-content:center;transition:transform .25s}
+.badge{position:fixed;left:22px;bottom:22px;z-index:20;width:88px;height:88px;border-radius:50%;border:0;padding:0;background:#f4ecdf;color:var(--blue);font:700 46px/1 Outfit,sans-serif;letter-spacing:0;cursor:pointer;box-shadow:0 6px 20px rgba(43,33,26,.25);display:flex;align-items:center;justify-content:center;transition:transform .25s}
 .badge:hover{transform:scale(1.08)}
-.badge .ex{margin-left:.08em;color:var(--blue)}
-.badge .e::after{width:.13em;height:.13em;background:var(--dot);transform:translate(calc(-50% - .012em),calc(-50% + .004em))}
+.badge img{width:100%;height:100%;border-radius:50%}
 #about{max-width:min(92vw,560px);background:var(--bg);color:var(--ink);padding:0;border:0}
 #about::backdrop{background:rgba(43,33,26,.45)}
 #about .in{padding:clamp(28px,5vw,48px)}
 #about .lg{color:var(--blue);font:700 56px/1 Outfit,sans-serif;letter-spacing:-.025em;margin-bottom:22px}
 #about .lg .or{color:var(--dot)}
-#about p{margin:0 0 14px;color:var(--mute)}
-#about p b{color:var(--ink);font-weight:500}
+#about h2{font-size:clamp(25px,3.4vw,34px);line-height:1.12;margin-bottom:18px;padding-right:20px}
+#about p{margin:0 0 14px;color:var(--ink);line-height:1.55}
+#about p b{font-weight:700}
 #about .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
 #about .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--ink)}
 </style>
-<button class="badge" id="badge" aria-label="Présentation de Choufti"><span class="e">o</span><span class="ex">i</span></button>
+<button class="badge" id="badge" aria-label="Qui sommes-nous ?"><img src="img/logo_c.png" alt="" width="88" height="88"></button>
 <dialog id="about" aria-label="Présentation">
   <button class="x" id="aboutX" aria-label="Fermer">×</button>
   <div class="in">
     <div class="lg">ch<span class="e">o</span>uf<span class="or"><span class="tt">t</span>i</span><span class="ex">i</span></div>
+    <h2>Deux futurs architectes, au service de votre vision</h2>
+    <p>Derrière Choufti, nous sommes deux associés en dernière année d'architecture. Nos études nous ont appris à lire un plan, à composer un espace et à voir une pièce avant qu'elle n'existe.</p>
+    <p>C'est ce regard que nous mettons dans chaque rendu : des proportions justes, des matières fidèles, une lumière travaillée. Nous reprenons une image jusqu'à ce que le moindre pli de tissu tombe comme il faut.</p>
+    <p>Un beau rendu ne devrait pas être réservé aux gros budgets : <b>nos prix restent très abordables</b>. Et vous échangez directement avec nous, du premier message à la livraison.</p>
+    <p>En darija, « choufti » parle de votre vision. À nous de lui donner une image.</p>
     <div class="row"><a class="btn js-wa" href="#contact">Écrire sur WhatsApp</a><a class="btn ghost js-mail" href="#contact">Envoyer un mail</a></div>
   </div>
 </dialog>
